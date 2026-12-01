@@ -958,6 +958,12 @@ const CARDS = [
     ex: "Wir <mark>haben</mark> die Rechnung <mark>bezahlt</mark>.", exPl: "Zapłaciliśmy rachunek.", note: "bezahlen → bezahlt (be-)" },
   { cat: "⏪ Perfekt bez ge-", emoji: "🔑", de: "hat verloren", pl: "zgubił(a), przegrał(a)",
     ex: "Ich <mark>habe</mark> meinen Schlüssel <mark>verloren</mark>.", exPl: "Zgubiłem klucz.", note: "verlieren → verloren (ver-)" },
+
+  // Dodane na życzenie
+  { cat: "💬 Rozmowa ze znajomymi", emoji: "💌", de: "einladen", pl: "zapraszać",
+    ex: "Ich <mark>lade</mark> dich am Samstag zum Grillfest <mark>ein</mark>.", exPl: "Zapraszam Cię w sobotę na grilla.", note: "czasownik rozdzielny; du lädst … ein, er lädt … ein; Perfekt: hat eingeladen (+ Akkusativ)" },
+  { cat: "🙂 Charakter", emoji: "🦥", de: "faul", pl: "leniwy",
+    ex: "Mein Bruder ist <mark>faul</mark> und bleibt am Wochenende im Bett.", exPl: "Mój brat jest leniwy i w weekend zostaje w łóżku.", note: "faul = też: zepsuty, zgniły (faule Eier)" },
 ];
 
 // Scenki: każda ma krótką historyjkę łączącą słowa w jeden wątek.
@@ -1049,10 +1055,11 @@ const SCENES = [
       ["<mark>Könnten Sie das bitte wiederholen?</mark>", "Czy mogłaby Pani to powtórzyć?"],
       ["<mark>Kannst du mir helfen?</mark> – Klar! Zu Hause <mark>wiederhole</mark> ich alles. Es <mark>macht Spaß</mark>!", "Możesz mi pomóc? – Jasne! W domu wszystko powtarzam. To sprawia radość!"],
     ] },
-  { title: "💬 Rozmowa ze znajomymi", words: ["Wie geht's?", "Ich habe keine Zeit.", "sich freuen auf + Akkusativ", "Das ist mir egal."],
+  { title: "💬 Rozmowa ze znajomymi", words: ["Wie geht's?", "Ich habe keine Zeit.", "sich freuen auf + Akkusativ", "einladen", "Das ist mir egal."],
     story: [
       ["<mark>Wie geht's</mark> dir? – Gut, danke!", "Jak się masz? – Dobrze, dziękuję!"],
       ["Hast du am Samstag Zeit? – Leider <mark>habe ich keine Zeit</mark>. Aber ich <mark>freue mich auf</mark> Sonntag!", "Masz czas w sobotę? – Niestety nie mam czasu. Ale cieszę się na niedzielę!"],
+      ["Ich <mark>lade</mark> dich am Samstag zum Grillfest <mark>ein</mark>. – Danke, ich freue mich!", "Zapraszam Cię w sobotę na grilla. – Dzięki, cieszę się!"],
       ["Pizza oder Pasta? – <mark>Das ist mir egal.</mark>", "Pizza czy makaron? – Jest mi wszystko jedno."],
     ] },
   { title: "🛏️ Porządek w mieszkaniu", words: ["das Schlafzimmer", "das Wohnzimmer", "die Küche", "das Bad", "Ordnung machen", "ordentlich / unordentlich", "sauber / schmutzig", "das Bett machen", "das Zimmer aufräumen", "lüften", "Staub wischen", "den Boden wischen", "putzen", "die Küche sauber machen", "das Bad putzen", "das Geschirr abwaschen", "die Wäsche aufhängen", "bügeln", "den Tisch decken", "den Tisch abräumen", "die Spülmaschine ausräumen", "den Müll rausbringen", "den Müll trennen", "die Blumen gießen"],
@@ -1085,10 +1092,11 @@ const SCENES = [
       ["In der Wohnung <mark>muss</mark> man <mark>die Schuhe ausziehen</mark>. Zu Hause <mark>muss</mark> ich nicht <mark>pünktlich sein</mark> – im Büro schon.", "W mieszkaniu trzeba zdjąć buty. W domu nie muszę być punktualny – w biurze tak."],
       ["<mark>Darf ich</mark> das Fenster öffnen? – Ja, das ist <mark>erlaubt</mark>. Du <mark>musst</mark> aber nicht! Du <mark>darfst</mark> auch warten.", "Czy mogę otworzyć okno? – Tak, to dozwolone. Ale nie musisz! Możesz też poczekać."],
     ] },
-  { title: "🙂 Charakter", words: ["sympathisch / unsympathisch", "nett", "freundlich / unfreundlich", "interessant / uninteressant", "langweilig", "fröhlich", "lustig", "intelligent", "kreativ", "ruhig"],
+  { title: "🙂 Charakter", words: ["sympathisch / unsympathisch", "nett", "freundlich / unfreundlich", "interessant / uninteressant", "langweilig", "fröhlich", "lustig", "intelligent", "kreativ", "faul", "ruhig"],
     story: [
       ["Meine neue Kollegin ist <mark>sympathisch</mark> und <mark>nett</mark>. Sie ist immer <mark>freundlich</mark>.", "Moja nowa koleżanka z pracy jest sympatyczna i miła. Jest zawsze przyjazna."],
       ["Sie ist <mark>fröhlich</mark> und <mark>lustig</mark>. Ihre Ideen sind <mark>kreativ</mark>.", "Jest wesoła i zabawna. Jej pomysły są kreatywne."],
+      ["Mein Bruder ist ganz anders: Er ist <mark>faul</mark> und bleibt am Wochenende im Bett.", "Mój brat jest zupełnie inny: jest leniwy i w weekend zostaje w łóżku."],
       ["Sie ist auch <mark>intelligent</mark>. Mit ihr ist die Arbeit nie <mark>langweilig</mark>, sondern <mark>interessant</mark>.", "Jest też inteligentna. Z nią praca nigdy nie jest nudna, tylko ciekawa."],
       ["Mein Chef ist <mark>ruhig</mark>, aber leider <mark>unfreundlich</mark> und <mark>unsympathisch</mark>. Seine Besprechungen sind <mark>uninteressant</mark>.", "Mój szef jest spokojny, ale niestety nieprzyjazny i niesympatyczny. Jego narady są nieciekawe."],
     ] },
